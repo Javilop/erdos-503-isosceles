@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the revision consulted."
+title: "A quadratic obstruction for two-distance sets and six exact isosceles numbers"
+authors:
+  - family-names: Lopez
+    given-names: Javi
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Javilop/erdos-503-isosceles"
+date-released: 2026-12-22
+preferred-citation:
+  type: unpublished
+  title: "A quadratic obstruction for two-distance sets and six exact isosceles numbers"
+  authors:
+    - family-names: Lopez
+      given-names: Javi
+  year: 2026
+  url: "https://github.com/Javilop/erdos-503-isosceles/blob/main/paper.pdf"
+  license: CC-BY-4.0
