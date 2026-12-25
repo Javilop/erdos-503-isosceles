@@ -38,4 +38,6 @@ bash ci/check.sh
 
 The Python checks use integer arithmetic and include six negative controls. The Lean tests inspect 17 axiom reports, reject 12 altered signatures and replay the proof in a fresh kernel. The [workflow](.github/workflows/check.yml) records the outputs.
 
+A [separate verification guide](VERIFICATION-GUIDE-eunven.md) proves the ratio bound in full, traces the proof of Yi's Theorem 1.4 to published inputs and checks the passage from points to binary data step by step.
+
 Javi Lopez directed this research. OpenAI Codex (GPT-6) contributed extensively to the argument, checking, literature search, code and writing. A separate search using Claude identified Yi's paper as relevant. The article and explanatory text are [CC BY 4.0](LICENSE-DATA). Original code is [MIT](LICENSE).
